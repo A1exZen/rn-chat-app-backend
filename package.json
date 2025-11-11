@@ -17,6 +17,7 @@
 	"author": "",
 	"license": "ISC",
 	"dependencies": {
+		"@prisma/client": "^6.19.0",
 		"@prisma/extension-accelerate": "^2.0.2",
 		"cors": "^2.8.5",
 		"express": "^5.1.0",
@@ -25,8 +26,7 @@
 		"save-dev": "^0.0.1-security",
 		"socket.io": "^4.8.1",
 		"tsx": "^4.20.6",
-		"uuid": "^13.0.0",
-		"@prisma/client": "^6.19.0"
+		"uuid": "^13.0.0"
 	},
 	"devDependencies": {
 		"@types/cors": "^2.8.19",
